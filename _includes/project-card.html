@@ -1,0 +1,25 @@
+{%- comment -%}
+  One project card. `include.project` is a single entry from _data/projects.yml.
+{%- endcomment -%}
+<article class="project">
+  <h3>{{ include.project.title }}</h3>
+  <p>{{ include.project.description }}</p>
+
+  {% if include.project.tools %}
+    <p class="tools">{{ include.project.tools | join: ", " }}</p>
+  {% endif %}
+
+  <p class="project-links">
+    {% if include.project.github %}<a href="{{ include.project.github }}">GitHub repository</a>{% endif %}
+    {% if include.project.live %}<a href="{{ include.project.live }}">Live project</a>{% endif %}
+    {% if include.project.pdf %}<a href="{{ include.project.pdf | relative_url }}">Open PDF</a>{% endif %}
+  </p>
+
+  {% if include.project.pdf %}
+    <details class="pdf">
+      <summary>View report on this page</summary>
+      <iframe src="{{ include.project.pdf | relative_url }}" title="{{ include.project.title }} report" loading="lazy"></iframe>
+      <p class="pdf-note">If the report doesn't show up (common on phones), use "Open PDF" above.</p>
+    </details>
+  {% endif %}
+</article>

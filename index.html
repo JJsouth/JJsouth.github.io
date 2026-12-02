@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<section class="about">
+  <h2>About</h2>
+  <p>{{ site.data.profile.bio }}</p>
+  <ul class="contact">
+    {% for link in site.data.profile.links %}
+      <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="projects">
+  <h2>Projects</h2>
+  {% for project in site.data.projects %}
+    {% include project-card.html project=project %}
+  {% endfor %}
+</section>

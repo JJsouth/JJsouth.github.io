@@ -1,0 +1,17 @@
+# Site-wide settings. Jekyll reads this file once at startup,
+# so restart `jekyll serve` after editing it (GitHub Pages rebuilds automatically).
+title: Jarom Southworth
+description: Data analyst telling the stories data is eager to share.
+
+# For a repo named <username>.github.io, leave both of these blank.
+# For any other repo name, set baseurl to "/<repo-name>".
+url: ""
+baseurl: "/Jaromsouthworth"
+
+# Keeps the build to just the files the site needs.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

@@ -1,0 +1,15 @@
+# Your bio and contact links. Edit here; the page updates automatically.
+name: Jarom Southworth
+bio: >-
+  Hello I'm Jarom,
+  I'm recently earned my bachelor's degree in data analytics. I love finding the stories that data is eagerly waiting to share! I'm passionate about expanding my analytics toolbox and creating the best version of whatever I work with, from processes to products to people.
+  When I’m not analyzing data, I can be found cuddling my two cats, tinkering in my homelab, breathing in the fresh mountain air, or narrowly missing first place in Mario Kart (I’ll wrestle that trophy away from my magnificent wife one day!
+
+# Add, remove, or reorder links freely. Each needs a label and a url.
+links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/jarom-southworth-9453b81ba/
+  - label: GitHub
+    url: https://github.com/JJsouth
+  - label: Email
+    url: mailto:Jaromsouthworth@gmail.com

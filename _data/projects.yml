@@ -1,0 +1,25 @@
+# One entry per project. The page loops over this list and builds a card for each.
+# Only `title` and `description` are required; delete any line you don't need.
+#
+#   title:       project name
+#   description: one or two sentences on the question, the method, and the result
+#   tools:       short list shown under the description
+#   github:      link to the repository
+#   pdf:         path to a PDF in assets/pdfs/ (adds a "View report" toggle)
+#   live:        link to a dashboard or any other page
+
+- title: Project title one
+  description: Replace this with what you set out to answer, how you approached it, and what you found.
+  tools: [SQL, Python]
+  github: https://github.com/YOUR-GITHUB-USERNAME/your-repo
+  pdf: /assets/pdfs/example-report.pdf
+
+- title: Project title two
+  description: A project with a GitHub link and no PDF. The report toggle only appears when `pdf` is set.
+  tools: [Python, pandas]
+  github: https://github.com/YOUR-GITHUB-USERNAME/your-other-repo
+
+- title: Project title three
+  description: A project that links to a live dashboard instead of a repository.
+  tools: [Excel, Tableau]
+  live: https://example.com

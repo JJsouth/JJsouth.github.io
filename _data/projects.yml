@@ -14,12 +14,3 @@
   github: https://github.com/JJsouth/wgu_wildfire_capstone
   pdf: /assets/pdfs/wildfire_capstone.pdf
 
-- title: Project title two
-  description: A project with a GitHub link and no PDF. The report toggle only appears when `pdf` is set.
-  tools: [Python, pandas]
-  github: https://github.com/YOUR-GITHUB-USERNAME/your-other-repo
-
-- title: Project title three
-  description: A project that links to a live dashboard instead of a repository.
-  tools: [Excel, Tableau]
-  live: https://example.com

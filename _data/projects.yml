@@ -8,11 +8,11 @@
 #   pdf:         path to a PDF in assets/pdfs/ (adds a "View report" toggle)
 #   live:        link to a dashboard or any other page
 
-- title: Project title one
-  description: Replace this with what you set out to answer, how you approached it, and what you found.
+- title: Determining Whether Wildfire Burn Area is Affected by the Initial Ignition Source
+  description: For my capstone project, I analyzed wildfire burn areas to statistically determine if final burn area is larger if started by human activiity or lightning strikes.
   tools: [SQL, Python]
-  github: https://github.com/YOUR-GITHUB-USERNAME/your-repo
-  pdf: /assets/pdfs/example-report.pdf
+  github: https://github.com/JJsouth/wgu_wildfire_capstone
+  pdf: /assets/pdfs/wildfire_capstone.pdf
 
 - title: Project title two
   description: A project with a GitHub link and no PDF. The report toggle only appears when `pdf` is set.
